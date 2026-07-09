@@ -1,0 +1,6 @@
+{
+  "name": "Uka Desserts",
+  "description": "An elegant, high-end digital storefront and administration panel for Uka Desserts, featuring animated page transitions, product discovery, a shopping cart, custom ordering, and a dashboard for managing products, active orders, and contact inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

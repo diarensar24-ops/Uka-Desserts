@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-gold-50: #fdfaf2;
+  --color-gold-100: #f9f1df;
+  --color-gold-200: #f2dec0;
+  --color-gold-300: #e8c495;
+  --color-gold-400: #dba66b;
+  --color-gold-500: #cf8747;
+  --color-gold-600: #bc6d36;
+  --color-gold-700: #9c522b;
+  --color-gold-800: #7e4125;
+  --color-gold-900: #66351f;
+  --color-gold-950: #3a1c0f;
+
+  --color-cream-50: #faf8f5;
+  --color-cream-100: #f4efe2;
+  --color-cream-200: #e8ded0;
+  --color-cream-300: #d5c3aa;
+  --color-cream-400: #bd9f7c;
+  --color-cream-500: #a88158;
+  --color-cream-600: #916843;
+  --color-cream-700: #795135;
+  --color-cream-800: #623f2a;
+  --color-cream-900: #513323;
+  --color-cream-950: #2c1a12;
+}
+
+/* Base body styles */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream-50);
+  color: var(--color-cream-950);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Smooth transitions */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar for premium panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-cream-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cream-400);
+}
